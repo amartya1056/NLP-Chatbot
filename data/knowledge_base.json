@@ -1,0 +1,187 @@
+{
+  "company": {
+    "name": "NexArch",
+    "assistant_name": "Nova",
+    "tagline": "Design, visualize, and ship resilient system architecture with AI.",
+    "description": "NexArch is an AI-powered software architecture platform that helps engineering teams design cloud systems, generate architecture diagrams from plain English, run automated design reviews, and estimate infrastructure cost — all in one workspace."
+  },
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "good evening",
+        "hey there", "hi nova", "hello there", "yo", "greetings", "what's up",
+        "howdy", "hi there"
+      ],
+      "responses": [
+        "Hi! I'm Nova, the NexArch assistant. 👋 I can help with features, pricing, integrations, or getting started. What would you like to know?",
+        "Hey there! 👋 Welcome to NexArch. Ask me anything about the platform — architecture design, pricing, security, or how to begin.",
+        "Hello! I'm Nova. How can I help you build better software architecture today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "later", "talk later",
+        "that's all", "i'm done", "cya", "see you later", "gotta go", "farewell"
+      ],
+      "responses": [
+        "Thanks for chatting! 👋 Come back anytime you want to design something great with NexArch.",
+        "Goodbye! If you need anything else, I'm right here in the corner. Happy building!",
+        "See you soon! Feel free to start a free trial whenever you're ready."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thx", "appreciate it", "thank you so much",
+        "cheers", "ty", "much appreciated", "thanks a lot", "awesome thanks"
+      ],
+      "responses": [
+        "You're very welcome! 😊 Anything else I can help you with?",
+        "Happy to help! Let me know if you have more questions about NexArch.",
+        "Anytime! Is there anything else you'd like to explore?"
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "what is nexarch", "tell me about nexarch", "what do you do",
+        "what is this", "who are you", "what is nova", "explain nexarch",
+        "what does nexarch do", "about the product", "what is your product",
+        "what can nexarch do", "describe nexarch"
+      ],
+      "responses": [
+        "NexArch is an AI-powered software architecture platform. You describe a system in plain English and NexArch generates architecture diagrams, runs automated design reviews, flags scalability and security risks, and estimates your cloud cost — all in one collaborative workspace. I'm Nova, its built-in assistant. 🚀"
+      ]
+    },
+    {
+      "tag": "features",
+      "patterns": [
+        "what are the features", "features", "what can it do", "capabilities",
+        "what features do you have", "list features", "product features",
+        "what tools do you offer", "main features", "key features",
+        "what's included"
+      ],
+      "responses": [
+        "Here's what NexArch gives your team:\n\n• 🧠 AI Architecture Generation — turn a prompt into a full system diagram\n• 🔍 Automated Design Reviews — catch single points of failure & anti-patterns\n• 🛡️ Security & Scalability Checks — best-practice guardrails on every design\n• 💰 Cloud Cost Estimation — see the AWS/GCP/Azure bill before you build\n• 🔗 Integrations — GitHub, Jira, Slack, Terraform export\n• 👥 Real-time Collaboration — comment and iterate with your team\n\nWant details on any one of these?"
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "how much does it cost", "pricing", "price", "plans", "how much",
+        "what are the plans", "cost", "subscription", "pricing plans",
+        "how much per month", "is it expensive", "what does it cost",
+        "monthly cost", "tell me about pricing"
+      ],
+      "responses": [
+        "NexArch has three plans:\n\n• Starter — Free forever: 3 projects, AI generation, community support\n• Pro — $29/user/month: unlimited projects, design reviews, cost estimation, integrations\n• Enterprise — Custom: SSO/SAML, on-prem export, dedicated support, audit logs\n\nAll paid plans start with a 14-day free trial — no credit card required. Want me to point you to the trial?"
+      ]
+    },
+    {
+      "tag": "free_trial",
+      "patterns": [
+        "free trial", "do you have a trial", "can i try it", "is there a free version",
+        "trial", "try for free", "free plan", "test it out",
+        "how do i start a trial", "sign up for trial", "is it free"
+      ],
+      "responses": [
+        "Yes! 🎉 There's a Starter plan that's free forever, plus a 14-day free trial of Pro with no credit card required. You can start from the 'Start Free' button at the top of the page — you'll be designing your first system in under two minutes."
+      ]
+    },
+    {
+      "tag": "getting_started",
+      "patterns": [
+        "how do i get started", "getting started", "how do i begin",
+        "how to start", "onboarding", "first steps", "how does it work",
+        "how do i use it", "where do i start", "quick start", "setup",
+        "how to use nexarch"
+      ],
+      "responses": [
+        "Getting started takes about 2 minutes:\n\n1️⃣ Create a free account (email or GitHub)\n2️⃣ Start a new project and describe your system in plain English — e.g. \"a scalable e-commerce backend on AWS\"\n3️⃣ NexArch generates the architecture diagram + a design review\n4️⃣ Iterate, invite your team, and export to Terraform when ready\n\nShall I show you where to sign up?"
+      ]
+    },
+    {
+      "tag": "integrations",
+      "patterns": [
+        "integrations", "what does it integrate with", "does it work with github",
+        "does it connect to slack", "terraform", "jira integration",
+        "api", "do you have an api", "third party integrations",
+        "connect to my tools", "export options", "does it support aws"
+      ],
+      "responses": [
+        "NexArch integrates with the tools you already use:\n\n• GitHub & GitLab — sync diagrams to your repo\n• Jira & Linear — turn design tasks into tickets\n• Slack — get design-review alerts\n• Terraform / CloudFormation — export infrastructure-as-code\n• REST API & webhooks — automate anything on the Pro & Enterprise plans\n\nWorks with AWS, GCP, and Azure resources out of the box."
+      ]
+    },
+    {
+      "tag": "security",
+      "patterns": [
+        "is it secure", "security", "how do you handle my data", "data privacy",
+        "is my data safe", "gdpr", "compliance", "soc2", "encryption",
+        "where is my data stored", "privacy policy", "do you sell my data"
+      ],
+      "responses": [
+        "Security is built in. 🛡️ NexArch is SOC 2 Type II compliant and GDPR-ready. All data is encrypted in transit (TLS 1.3) and at rest (AES-256). We never train public models on your private designs, and Enterprise customers can run an on-prem / VPC deployment. You can request our security whitepaper from the sales team anytime."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "i need help", "support", "contact support", "how do i contact you",
+        "customer service", "talk to a human", "help me", "i have a problem",
+        "something is broken", "report a bug", "contact", "reach support",
+        "email support"
+      ],
+      "responses": [
+        "I'm happy to help! For anything I can't answer, our team is reachable at support@nexarch.io, or use the in-app chat (Pro plans get priority support with a <2h response time). If you tell me what's going wrong, I'll do my best to sort it out right here."
+      ]
+    },
+    {
+      "tag": "demo_request",
+      "patterns": [
+        "can i get a demo", "book a demo", "schedule a demo", "request a demo",
+        "i want a demo", "show me a demo", "live demo", "talk to sales",
+        "book a call", "product walkthrough"
+      ],
+      "responses": [
+        "Absolutely! 📅 You can book a 30-minute live demo with our solutions team at nexarch.io/demo — pick any slot that works for you. Prefer to explore first? The free Starter plan lets you try everything hands-on right now."
+      ]
+    },
+    {
+      "tag": "careers",
+      "patterns": [
+        "are you hiring", "careers", "jobs", "work at nexarch", "job openings",
+        "do you have any openings", "join the team", "careers page"
+      ],
+      "responses": [
+        "We're growing! 🌱 NexArch is remote-first and hiring across engineering, design, and developer relations. Check out the open roles at nexarch.io/careers — we'd love to hear from you."
+      ]
+    },
+    {
+      "tag": "capabilities_bot",
+      "patterns": [
+        "what can you do", "how can you help", "what can i ask you",
+        "what do you know", "help", "options", "what should i ask"
+      ],
+      "responses": [
+        "I'm Nova, and I can help you with:\n\n• 📦 What NexArch is and its features\n• 💰 Pricing & free trials\n• 🚀 Getting started / onboarding\n• 🔗 Integrations & the API\n• 🛡️ Security & compliance\n• 📅 Booking a demo or contacting support\n\nJust ask in your own words — try \"How much does Pro cost?\" or \"Does it work with GitHub?\""
+      ]
+    },
+    {
+      "tag": "identity",
+      "patterns": [
+        "are you a robot", "are you human", "are you ai", "are you a bot",
+        "is this a real person", "who made you", "what are you"
+      ],
+      "responses": [
+        "I'm Nova — an AI assistant built into NexArch. 🤖 I use natural-language processing to understand your questions and answer from our knowledge base. Not human, but always here to help. What can I do for you?"
+      ]
+    }
+  ],
+  "fallbacks": [
+    "That's a great question — I'm not 100% sure I have the answer to that one. I'm best with questions about NexArch's features, pricing, integrations, security, and getting started. Could you rephrase, or would you like our team to reach out at support@nexarch.io?",
+    "Hmm, I didn't quite catch that. I can help with NexArch features, pricing, trials, integrations, and support. Try asking one of those, or type 'what can you do' to see everything I cover.",
+    "I want to give you an accurate answer, so let me be honest — that's outside what I know well. For anything specific, support@nexarch.io is your best bet. Meanwhile, ask me about features, pricing, or how to get started!"
+  ]
+}

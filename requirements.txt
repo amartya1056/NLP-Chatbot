@@ -1,0 +1,23 @@
+# ─────────────────────────────────────────────────────────────
+# NexArch AI Chatbot — Python dependencies
+# ─────────────────────────────────────────────────────────────
+
+# Web framework
+Flask==3.0.3
+
+# NLP — classic preprocessing (tokenizing, lemmatizing, sentiment)
+nltk==3.8.1
+
+# Lightweight semantic intent matching (TF-IDF + cosine similarity)
+scikit-learn==1.4.2
+numpy==1.26.4
+
+# ─────────────────────────────────────────────────────────────
+# Hugging Face neural fallback (open-ended conversation).
+# The app runs fine WITHOUT these — it degrades gracefully to the
+# knowledge-base + rule engine. COMMENT THEM OUT (add a leading '#')
+# for a fast, lightweight install — handy on Replit, since `torch`
+# is a large download (~200MB+). See README → "Lightweight mode".
+# ─────────────────────────────────────────────────────────────
+transformers==4.41.2
+torch==2.3.1

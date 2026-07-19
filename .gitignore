@@ -1,0 +1,26 @@
+# ── Python ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── App data ────────────────────────────
+*.db
+nexarch.db
+*.log
+cookies*.txt
+
+# ── NLTK / model caches ─────────────────
+nltk_data/
+.cache/
+
+# ── Editors / OS ────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Env ─────────────────────────────────
+.env

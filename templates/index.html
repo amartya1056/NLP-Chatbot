@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+
+{% block body %}
+<div class="app" id="app">
+
+  <!-- ───────────────────────── Sidebar ───────────────────────── -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__head">
+      <div class="brand">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28">
+            <rect width="32" height="32" rx="8" fill="url(#g)"/>
+            <path d="M9 22V10l7 8 7-8v12" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+            <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+              <stop stop-color="#7c6bff"/><stop offset="1" stop-color="#4f8bff"/>
+            </linearGradient></defs>
+          </svg>
+        </span>
+        <div class="brand__text">
+          <strong>NexArch</strong>
+          <small>AI Assistant · Nova</small>
+        </div>
+      </div>
+      <button class="icon-btn sidebar__close" id="sidebarClose" title="Close sidebar" aria-label="Close sidebar">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <button class="new-chat" id="newChatBtn">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      New chat
+    </button>
+
+    <div class="convos" id="convoList">
+      <!-- conversation items injected by JS -->
+      <p class="convos__empty" id="convosEmpty">No conversations yet.</p>
+    </div>
+
+    <div class="sidebar__foot">
+      <div class="foot-card">
+        <div class="foot-card__dot"></div>
+        <div>
+          <strong>NexArch Cloud</strong>
+          <small id="statLine">Logging every interaction</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- backdrop for mobile sidebar -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- ───────────────────────── Chat panel ───────────────────────── -->
+  <main class="chat">
+    <header class="topbar">
+      <button class="icon-btn" id="sidebarOpen" title="Open sidebar" aria-label="Open sidebar">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="topbar__title">
+        <span class="status-dot"></span>
+        <span id="chatTitle">New chat</span>
+      </div>
+      <div class="topbar__actions">
+        <button class="ghost-btn" id="clearBtn" title="Clear this conversation">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 7h16M9 7V5h6v2M6 7l1 12h10l1-12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          Clear
+        </button>
+        <a class="cta-btn" href="#" onclick="return false;">Start Free</a>
+      </div>
+    </header>
+
+    <div class="messages" id="messages">
+      <!-- Welcome / empty state -->
+      <section class="welcome" id="welcome">
+        <div class="welcome__logo">
+          <svg viewBox="0 0 32 32" width="52" height="52">
+            <rect width="32" height="32" rx="9" fill="url(#g2)"/>
+            <path d="M9 22V10l7 8 7-8v12" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+            <defs><linearGradient id="g2" x1="0" y1="0" x2="32" y2="32">
+              <stop stop-color="#7c6bff"/><stop offset="1" stop-color="#4f8bff"/>
+            </linearGradient></defs>
+          </svg>
+        </div>
+        <h1>Hi, I'm Nova 👋</h1>
+        <p class="welcome__tag">{{ company.tagline }}</p>
+        <p class="welcome__sub">Ask me anything about NexArch — features, pricing, integrations, security, or how to get started.</p>
+
+        <div class="suggestions" id="suggestions">
+          <button class="chip" data-prompt="What is NexArch?">
+            <span class="chip__emoji">🚀</span> What is NexArch?
+          </button>
+          <button class="chip" data-prompt="How much does the Pro plan cost?">
+            <span class="chip__emoji">💰</span> How much does Pro cost?
+          </button>
+          <button class="chip" data-prompt="Does it integrate with GitHub and Slack?">
+            <span class="chip__emoji">🔗</span> Integrations?
+          </button>
+          <button class="chip" data-prompt="How do I get started with NexArch?">
+            <span class="chip__emoji">✨</span> How do I get started?
+          </button>
+        </div>
+      </section>
+      <!-- messages injected here by JS -->
+    </div>
+
+    <!-- Composer -->
+    <div class="composer">
+      <form class="composer__box" id="chatForm" autocomplete="off">
+        <textarea
+          id="input"
+          class="composer__input"
+          placeholder="Message Nova…"
+          rows="1"
+          maxlength="2000"></textarea>
+        <button type="submit" class="send-btn" id="sendBtn" title="Send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 12l16-8-6 8 6 8-16-8z" fill="currentColor"/></svg>
+        </button>
+      </form>
+      <p class="composer__hint">Nova is an AI assistant and can make mistakes. Answers come from NexArch's knowledge base.</p>
+    </div>
+  </main>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+{% endblock %}
